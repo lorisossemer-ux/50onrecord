@@ -1,0 +1,197 @@
+{
+  "id": "1971-deep-purple-highway-star",
+  "artist": "Deep Purple",
+  "song": "Highway Star",
+  "year": 1971,
+  "decade": "70",
+  "strand": "studio",
+  "italian": false,
+  "facts": [
+    {
+      "claim": "I Deep Purple scrissero Highway Star sul pullman del tour, diretti a un concerto a Portsmouth nel 1971, e la suonarono la sera stessa.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Highway_Star_(song)",
+          "title": "Highway Star (song)",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://www.loudersound.com/bands-artists/a-metal-fans-guide-to-deep-purple",
+          "title": "A metal fan's guide to hard rock pioneers Deep Purple",
+          "publisher": "Louder"
+        }
+      ]
+    },
+    {
+      "claim": "Ritchie Blackmore scrisse l'assolo di chitarra nota per nota circa una settimana prima di registrarlo.",
+      "sources": [
+        {
+          "url": "https://faroutmagazine.co.uk/deep-purple-song-ritchie-blackmore-wrote-as-a-joke/",
+          "title": "The classic Deep Purple song Ritchie Blackmore wrote as a joke",
+          "publisher": "Far Out Magazine"
+        },
+        {
+          "url": "https://www.songfacts.com/facts/deep-purple/highway-star",
+          "title": "Highway Star",
+          "publisher": "Songfacts"
+        }
+      ]
+    },
+    {
+      "claim": "Blackmore voleva che l'assolo suonasse come qualcuno che guida un'auto veloce.",
+      "sources": [
+        {
+          "url": "https://faroutmagazine.co.uk/deep-purple-song-ritchie-blackmore-wrote-as-a-joke/",
+          "title": "The classic Deep Purple song Ritchie Blackmore wrote as a joke",
+          "publisher": "Far Out Magazine"
+        },
+        {
+          "url": "https://www.songfacts.com/facts/deep-purple/highway-star",
+          "title": "Highway Star",
+          "publisher": "Songfacts"
+        }
+      ]
+    },
+    {
+      "claim": "Highway Star fu registrata a Montreux, in Svizzera, nel dicembre 1971 ed è il brano che apre l'album Machine Head.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Highway_Star_(song)",
+          "title": "Highway Star (song)",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://www.songfacts.com/facts/deep-purple/highway-star",
+          "title": "Highway Star",
+          "publisher": "Songfacts"
+        }
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "kind": "cover",
+      "heading_cuts": [
+        "SCRITTA",
+        "su un",
+        "PULLMAN"
+      ],
+      "body": null,
+      "marker": "e suonata la sera stessa ↓",
+      "photos": [
+        {
+          "query": "Ritchie Blackmore Deep Purple",
+          "commons_file": null,
+          "role": "main",
+          "subject": "Ritchie Blackmore"
+        },
+        {
+          "query": "Ian Gillan Deep Purple",
+          "commons_file": null,
+          "role": "side",
+          "subject": "Ian Gillan"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "note",
+      "heading_cuts": [
+        "PORTSMOUTH",
+        "1971"
+      ],
+      "body": "I Deep Purple scrissero Highway Star sul pullman del tour, diretti a un concerto a Portsmouth nel 1971, e la suonarono la sera stessa.",
+      "marker": "scritta in viaggio",
+      "photos": [
+        {
+          "query": "Deep Purple 1970s concert",
+          "commons_file": null,
+          "role": "main",
+          "subject": "Deep Purple"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "note",
+      "heading_cuts": [
+        "L'ASSOLO",
+        "nota per nota"
+      ],
+      "body": "Ritchie Blackmore scrisse l'assolo di chitarra nota per nota circa una settimana prima di registrarlo.",
+      "marker": "niente improvvisazione",
+      "photos": [
+        {
+          "query": "Ritchie Blackmore guitar",
+          "commons_file": null,
+          "role": "main",
+          "subject": "Ritchie Blackmore"
+        }
+      ],
+      "source_note": "fonte: Ritchie Blackmore, intervista"
+    },
+    {
+      "kind": "emotion",
+      "heading_cuts": [
+        "UN'AUTO",
+        "VELOCE"
+      ],
+      "body": "Blackmore voleva che l'assolo suonasse come qualcuno che guida un'auto veloce.",
+      "marker": "mandala a chi corre sempre.",
+      "photos": [
+        {
+          "query": "Ritchie Blackmore live",
+          "commons_file": null,
+          "role": "side",
+          "subject": "Ritchie Blackmore"
+        }
+      ],
+      "source_note": "fonte: Ritchie Blackmore, intervista"
+    },
+    {
+      "kind": "result",
+      "heading_cuts": [
+        "MONTREUX",
+        "DICEMBRE 1971"
+      ],
+      "body": "Highway Star fu registrata a Montreux, in Svizzera, nel dicembre 1971 ed è il brano che apre l'album Machine Head.",
+      "marker": null,
+      "photos": [
+        {
+          "query": "Ian Gillan Deep Purple live",
+          "commons_file": null,
+          "role": "main",
+          "subject": "Ian Gillan"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "final",
+      "heading_cuts": [
+        "E TU?"
+      ],
+      "body": null,
+      "marker": "scrivila nei commenti ↓",
+      "photos": [
+        {
+          "query": "Jon Lord Deep Purple",
+          "commons_file": null,
+          "role": "side",
+          "subject": "Jon Lord"
+        }
+      ],
+      "source_note": null
+    }
+  ],
+  "caption_body": "I Deep Purple scrissero Highway Star sul pullman del tour, diretti a un concerto a Portsmouth nel 1971, e la suonarono la sera stessa. Ritchie Blackmore scrisse l'assolo nota per nota circa una settimana prima di registrarlo: voleva che suonasse come qualcuno che guida un'auto veloce. La registrazione è del dicembre 1971 a Montreux, e il brano apre Machine Head.",
+  "question": "Qual è il tuo brano dei Deep Purple preferito?",
+  "listen_track": "Deep Purple – Highway Star",
+  "lyric_quote": null,
+  "hashtags": [
+    "#deeppurple",
+    "#ritchieblackmore",
+    "#musica70",
+    "#50onrecord"
+  ]
+}
