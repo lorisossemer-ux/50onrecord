@@ -1,0 +1,307 @@
+{
+  "id": "1986-bon-jovi-you-give-love-a-bad-name",
+  "artist": "Bon Jovi",
+  "song": "You Give Love a Bad Name",
+  "year": 1986,
+  "decade": "80",
+  "strand": "studio",
+  "italian": false,
+  "facts": [
+    {
+      "claim": "You Give Love a Bad Name è firmata da Jon Bon Jovi, Richie Sambora e Desmond Child.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/You_Give_Love_a_Bad_Name",
+          "title": "You Give Love a Bad Name",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://www.songfacts.com/facts/Bon-Jovi/You-give-love-a-bad-name",
+          "title": "You Give Love A Bad Name",
+          "publisher": "Songfacts"
+        }
+      ]
+    },
+    {
+      "claim": "Jon Bon Jovi, Richie Sambora e Desmond Child scrissero il brano nel seminterrato della casa della madre di Sambora, nel New Jersey.",
+      "sources": [
+        {
+          "url": "https://www.songfacts.com/facts/Bon-Jovi/You-give-love-a-bad-name",
+          "title": "You Give Love A Bad Name",
+          "publisher": "Songfacts"
+        },
+        {
+          "url": "https://www.iheart.com/content/20-things-you-might-not-know-about-bon-jovis-slippery-when-wet-2017-08-18/",
+          "title": "20 Things You Might Not Know About Bon Jovi's Slippery When Wet",
+          "publisher": "iHeart"
+        }
+      ]
+    },
+    {
+      "claim": "La melodia era nata in If You Were a Woman (And I Was a Man), un brano scritto per Bonnie Tyler con un testo diverso.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/You_Give_Love_a_Bad_Name",
+          "title": "You Give Love a Bad Name",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://www.iheart.com/content/20-things-you-might-not-know-about-bon-jovis-slippery-when-wet-2017-08-18/",
+          "title": "20 Things You Might Not Know About Bon Jovi's Slippery When Wet",
+          "publisher": "iHeart"
+        },
+        {
+          "url": "https://stereogum.com/2113262/the-number-ones-bon-jovis-you-give-love-a-bad-name/columns/the-number-ones",
+          "title": "The Number Ones: Bon Jovi's \"You Give Love A Bad Name\"",
+          "publisher": "Stereogum"
+        }
+      ]
+    },
+    {
+      "claim": "Desmond Child, insoddisfatto di come era andato il brano di Bonnie Tyler, lo riscrisse con Jon Bon Jovi e Richie Sambora.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/You_Give_Love_a_Bad_Name",
+          "title": "You Give Love a Bad Name",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://www.iheart.com/content/20-things-you-might-not-know-about-bon-jovis-slippery-when-wet-2017-08-18/",
+          "title": "20 Things You Might Not Know About Bon Jovi's Slippery When Wet",
+          "publisher": "iHeart"
+        },
+        {
+          "url": "https://stereogum.com/2113262/the-number-ones-bon-jovis-you-give-love-a-bad-name/columns/the-number-ones",
+          "title": "The Number Ones: Bon Jovi's \"You Give Love A Bad Name\"",
+          "publisher": "Stereogum"
+        }
+      ]
+    },
+    {
+      "claim": "Slippery When Wet, l'album del 1986 che contiene il brano, fu prodotto da Bruce Fairbairn e registrato a Vancouver.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/You_Give_Love_a_Bad_Name",
+          "title": "You Give Love a Bad Name",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://www.songfacts.com/facts/Bon-Jovi/You-give-love-a-bad-name",
+          "title": "You Give Love A Bad Name",
+          "publisher": "Songfacts"
+        },
+        {
+          "url": "https://stereogum.com/2113262/the-number-ones-bon-jovis-you-give-love-a-bad-name/columns/the-number-ones",
+          "title": "The Number Ones: Bon Jovi's \"You Give Love A Bad Name\"",
+          "publisher": "Stereogum"
+        }
+      ]
+    },
+    {
+      "claim": "Il 29 novembre 1986 You Give Love a Bad Name arrivò al numero 1 della Billboard Hot 100, il primo numero 1 della band.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/You_Give_Love_a_Bad_Name",
+          "title": "You Give Love a Bad Name",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://udiscovermusic.com/stories/bon-jovi-you-give-love-a-bad-name-song",
+          "title": "'You Give Love A Bad Name': Bon Jovi's First Anthem",
+          "publisher": "uDiscover Music"
+        }
+      ]
+    },
+    {
+      "claim": "You Give Love a Bad Name rimase al numero 1 per una settimana.",
+      "sources": [
+        {
+          "url": "https://www.songfacts.com/facts/Bon-Jovi/You-give-love-a-bad-name",
+          "title": "You Give Love A Bad Name",
+          "publisher": "Songfacts"
+        },
+        {
+          "url": "https://stereogum.com/2113262/the-number-ones-bon-jovis-you-give-love-a-bad-name/columns/the-number-ones",
+          "title": "The Number Ones: Bon Jovi's \"You Give Love A Bad Name\"",
+          "publisher": "Stereogum"
+        }
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "kind": "cover",
+      "heading_cuts": [
+        "NATA IN UN",
+        "SEMINTERRATO",
+        "del NEW JERSEY"
+      ],
+      "body": null,
+      "marker": "la storia di un numero 1 ↓",
+      "photos": [
+        {
+          "query": "Jon Bon Jovi 1987",
+          "commons_file": null,
+          "role": "main",
+          "subject": "Jon Bon Jovi"
+        },
+        {
+          "query": "Richie Sambora",
+          "commons_file": null,
+          "role": "side",
+          "subject": "Richie Sambora"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "note",
+      "heading_cuts": [
+        "NEW JERSEY",
+        "SEMINTERRATO"
+      ],
+      "body": "Jon Bon Jovi, Richie Sambora e Desmond Child scrivono il brano nel seminterrato della casa della madre di Sambora, nel New Jersey.",
+      "marker": "casa della madre di Sambora",
+      "photos": [
+        {
+          "query": "Richie Sambora",
+          "commons_file": null,
+          "role": "main",
+          "subject": "Richie Sambora"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "trio",
+      "heading_cuts": [
+        "TRE",
+        "AUTORI"
+      ],
+      "body": "You Give Love a Bad Name è firmata da Jon Bon Jovi, Richie Sambora e Desmond Child.",
+      "marker": "Jon Bon Jovi: autore | Richie Sambora: autore | Desmond Child: autore",
+      "photos": [
+        {
+          "query": "Jon Bon Jovi 1987",
+          "commons_file": null,
+          "role": "trio",
+          "subject": "Jon Bon Jovi"
+        },
+        {
+          "query": "Richie Sambora",
+          "commons_file": null,
+          "role": "trio",
+          "subject": "Richie Sambora"
+        },
+        {
+          "query": "Desmond Child",
+          "commons_file": null,
+          "role": "trio",
+          "subject": "Desmond Child"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "note",
+      "heading_cuts": [
+        "PRIMA ERA",
+        "UN ALTRO",
+        "BRANO"
+      ],
+      "body": "La melodia era nata in If You Were a Woman (And I Was a Man), un brano scritto per Bonnie Tyler con un testo diverso.",
+      "marker": "scritto per Bonnie Tyler",
+      "photos": [
+        {
+          "query": "Desmond Child",
+          "commons_file": null,
+          "role": "main",
+          "subject": "Desmond Child"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "note",
+      "heading_cuts": [
+        "VANCOUVER"
+      ],
+      "body": "Slippery When Wet, l'album del 1986 che contiene il brano, è prodotto da Bruce Fairbairn e registrato a Vancouver.",
+      "marker": "registrato a Vancouver",
+      "photos": [
+        {
+          "query": "Jon Bon Jovi live",
+          "commons_file": null,
+          "role": "main",
+          "subject": "Jon Bon Jovi"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "emotion",
+      "heading_cuts": [
+        "DA TYLER",
+        "A BON JOVI"
+      ],
+      "body": "Desmond Child, insoddisfatto di come era andato il brano di Bonnie Tyler, lo riscrive con Jon Bon Jovi e Richie Sambora.",
+      "marker": "lo riscrive con Jon Bon Jovi e Richie Sambora",
+      "photos": [
+        {
+          "query": "Desmond Child",
+          "commons_file": null,
+          "role": "side",
+          "subject": "Desmond Child"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "result",
+      "heading_cuts": [
+        "N°1",
+        "29 NOVEMBRE",
+        "1986"
+      ],
+      "body": "Il 29 novembre 1986 il brano arriva al numero 1 della Billboard Hot 100. È il primo numero 1 della band. Ci resta per una settimana.",
+      "marker": "il primo numero 1 della band",
+      "photos": [
+        {
+          "query": "Jon Bon Jovi 1987",
+          "commons_file": null,
+          "role": "main",
+          "subject": "Jon Bon Jovi"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "final",
+      "heading_cuts": [
+        "E TU?"
+      ],
+      "body": null,
+      "marker": "scrivila nei commenti ↓",
+      "photos": [
+        {
+          "query": "Richie Sambora",
+          "commons_file": null,
+          "role": "side",
+          "subject": "Richie Sambora"
+        }
+      ],
+      "source_note": null
+    }
+  ],
+  "caption_body": "Nel seminterrato della casa della madre di Richie Sambora, nel New Jersey, Jon Bon Jovi, Sambora e Desmond Child scrivono You Give Love a Bad Name. La melodia era nata in un brano scritto per Bonnie Tyler, con un testo diverso. Il 29 novembre 1986 il brano arriva al numero 1 della Billboard Hot 100: è il primo numero 1 della band.",
+  "question": "Qual è la canzone dei Bon Jovi che sai a memoria?",
+  "listen_track": "Bon Jovi – You Give Love a Bad Name",
+  "lyric_quote": null,
+  "hashtags": [
+    "#bonjovi",
+    "#slipperywhenwet",
+    "#musica80",
+    "#storiedellamusica",
+    "#50onrecord"
+  ]
+}
