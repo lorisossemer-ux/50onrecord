@@ -1,0 +1,49 @@
+{
+  "id": "1969-beatles-get-back-palco",
+  "artist": "The Beatles",
+  "song": "Get Back",
+  "decade": "60",
+  "strand": "palco",
+  "italian": false,
+  "key": "beatles|get back|palco",
+  "issue": 56,
+  "status": "ready",
+  "created_at": "2026-12-02T16:45:49.970352+00:00",
+  "photos": [
+    {
+      "author": "United Press International, photographer unknown",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Beatles_arrive_at_JFK_Airport.jpg"
+    },
+    {
+      "author": "John Mathew Smith &amp; www.celebrity-photos.com from Laurel  Maryland, USA",
+      "license": "CC BY-SA 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Julian_Lennon_2000.jpg"
+    },
+    {
+      "author": "Capitol Records",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Paul_McCartney_and_George_Martin_in_studio_1966.JPG"
+    },
+    {
+      "author": "David Hume Kennerly",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Billy_Preston.jpg"
+    },
+    {
+      "author": "Patrick Grace from Montreal, Canada",
+      "license": "CC BY 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1960s_Coral_Sitar_(identical_to_two_1st_model_in_1967_given_to_John_and_George),_1974_Fender_Bass_VI_(exact_replica_of_George_and_John%27s_1968_model)_-_The_Beatles_in_Montr%C3%A9al_-_Pointe-%C3%A0-Calli%C3%A8re_(2013-06-23_14.22.18_by_Patrick_Grace).jpg"
+    },
+    {
+      "author": "John Kosh / Iain Macmillan",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Beatles_Abbey_Road_album_cover.jpg"
+    },
+    {
+      "author": "Photographer: Bill Mitchell, New York City.",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ringo_Starr_circa_1965.jpg"
+    }
+  ]
+}
