@@ -1,0 +1,300 @@
+{
+  "id": "1970-black-sabbath-paranoid",
+  "artist": "Black Sabbath",
+  "song": "Paranoid",
+  "year": 1970,
+  "decade": "70",
+  "strand": "studio",
+  "italian": false,
+  "facts": [
+    {
+      "claim": "Geezer Butler ha dichiarato che Paranoid fu scritta come un ripensamento: alla band serviva un riempitivo di tre minuti per l'album.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paranoid_(Black_Sabbath_song)",
+          "title": "Paranoid (Black Sabbath song)",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://wcsx.com/2024/01/04/black-sabbath-paranoid-the-band-was-out-to-lunch/",
+          "title": "Black Sabbath 'Paranoid' - The Band Was Out To Lunch",
+          "publisher": "94.7 WCSX"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/music/articles/black-sabbaths-paranoid-became-first-185642171.html",
+          "title": "How Black Sabbath's 'Paranoid' Became Their First Chart-Topping Hit in Just Minutes",
+          "publisher": "Yahoo Entertainment"
+        }
+      ]
+    },
+    {
+      "claim": "Le registrazioni dell'album Paranoid iniziarono il 16 giugno 1970.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paranoid_(album)",
+          "title": "Paranoid (album)",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://riffology.co/posts/the-making-of-paranoid-by-black-sabbath/",
+          "title": "Paranoid by Black Sabbath: The Complete Story",
+          "publisher": "Riffology"
+        }
+      ]
+    },
+    {
+      "claim": "Tony Iommi inventò il riff di Paranoid mentre gli altri erano fuori a mangiare; al ritorno gli fece ascoltare l'idea.",
+      "sources": [
+        {
+          "url": "https://riffology.co/posts/the-making-of-paranoid-by-black-sabbath/",
+          "title": "Paranoid by Black Sabbath: The Complete Story",
+          "publisher": "Riffology"
+        },
+        {
+          "url": "https://wcsx.com/2024/01/04/black-sabbath-paranoid-the-band-was-out-to-lunch/",
+          "title": "Black Sabbath 'Paranoid' - The Band Was Out To Lunch",
+          "publisher": "94.7 WCSX"
+        }
+      ]
+    },
+    {
+      "claim": "Geezer Butler scrisse in fretta il testo di Paranoid e Ozzy Osbourne lo leggeva mentre cantava.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paranoid_(Black_Sabbath_song)",
+          "title": "Paranoid (Black Sabbath song)",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/music/articles/black-sabbaths-paranoid-became-first-185642171.html",
+          "title": "How Black Sabbath's 'Paranoid' Became Their First Chart-Topping Hit in Just Minutes",
+          "publisher": "Yahoo Entertainment"
+        },
+        {
+          "url": "https://wcsx.com/2024/01/04/black-sabbath-paranoid-the-band-was-out-to-lunch/",
+          "title": "Black Sabbath 'Paranoid' - The Band Was Out To Lunch",
+          "publisher": "94.7 WCSX"
+        }
+      ]
+    },
+    {
+      "claim": "L'album doveva intitolarsi War Pigs; la casa discografica fece scegliere il titolo Paranoid.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paranoid_(Black_Sabbath_song)",
+          "title": "Paranoid (Black Sabbath song)",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/music/articles/black-sabbaths-paranoid-became-first-185642171.html",
+          "title": "How Black Sabbath's 'Paranoid' Became Their First Chart-Topping Hit in Just Minutes",
+          "publisher": "Yahoo Entertainment"
+        },
+        {
+          "url": "https://riffology.co/posts/the-making-of-paranoid-by-black-sabbath/",
+          "title": "Paranoid by Black Sabbath: The Complete Story",
+          "publisher": "Riffology"
+        }
+      ]
+    },
+    {
+      "claim": "Il singolo Paranoid uscì nell'agosto 1970 e raggiunse il numero 4 nella classifica britannica dei singoli.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paranoid_(Black_Sabbath_song)",
+          "title": "Paranoid (Black Sabbath song)",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://riffology.co/posts/the-making-of-paranoid-by-black-sabbath/",
+          "title": "Paranoid by Black Sabbath: The Complete Story",
+          "publisher": "Riffology"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/music/articles/black-sabbaths-paranoid-became-first-185642171.html",
+          "title": "How Black Sabbath's 'Paranoid' Became Their First Chart-Topping Hit in Just Minutes",
+          "publisher": "Yahoo Entertainment"
+        }
+      ]
+    },
+    {
+      "claim": "L'album Paranoid uscì il 18 settembre 1970 e arrivò al numero 1 nella classifica britannica degli album.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paranoid_(album)",
+          "title": "Paranoid (album)",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://riffology.co/posts/the-making-of-paranoid-by-black-sabbath/",
+          "title": "Paranoid by Black Sabbath: The Complete Story",
+          "publisher": "Riffology"
+        }
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "kind": "cover",
+      "heading_cuts": [
+        "UN RIFF",
+        "mentre gli altri",
+        "MANGIAVANO"
+      ],
+      "body": null,
+      "marker": "la storia vera di un riempitivo ↓",
+      "photos": [
+        {
+          "query": "Black Sabbath 1970",
+          "commons_file": "Black Sabbath (1970).jpg",
+          "role": "main",
+          "subject": "Black Sabbath"
+        },
+        {
+          "query": "Geezer Butler 1970",
+          "commons_file": "Geezer Butler, 1970.jpg",
+          "role": "side",
+          "subject": "Geezer Butler"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "note",
+      "heading_cuts": [
+        "GIUGNO",
+        "1970"
+      ],
+      "body": "Le registrazioni dell'album iniziano il 16 giugno 1970. Alla band serve ancora un riempitivo di tre minuti per l'album.",
+      "marker": "mancava ancora un pezzo →",
+      "photos": [
+        {
+          "query": "Black Sabbath 1970",
+          "commons_file": null,
+          "role": "main",
+          "subject": "Black Sabbath"
+        }
+      ],
+      "source_note": "fonte: Geezer Butler, Guitar World (2004)"
+    },
+    {
+      "kind": "note",
+      "heading_cuts": [
+        "IL RIFF"
+      ],
+      "body": "Tony Iommi inventa il riff mentre gli altri sono fuori a mangiare. Quando tornano, fa ascoltare loro l'idea.",
+      "marker": "Tony: il riff",
+      "photos": [
+        {
+          "query": "Tony Iommi 1970",
+          "commons_file": "SabsIommi.jpg",
+          "role": "main",
+          "subject": "Tony Iommi"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "note",
+      "heading_cuts": [
+        "IL TESTO"
+      ],
+      "body": "Geezer Butler scrive in fretta il testo. Ozzy Osbourne lo legge mentre canta.",
+      "marker": "Geezer: il testo | Ozzy: la voce",
+      "photos": [
+        {
+          "query": "Ozzy Osbourne 1970",
+          "commons_file": "Ozzy1970.jpg",
+          "role": "main",
+          "subject": "Ozzy Osbourne"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "note",
+      "heading_cuts": [
+        "WAR PIGS",
+        "diventa",
+        "PARANOID"
+      ],
+      "body": "L'album doveva intitolarsi War Pigs. La casa discografica fa scegliere il titolo Paranoid.",
+      "marker": "il titolo l'ha scelto l'etichetta",
+      "photos": [
+        {
+          "query": "Black Sabbath 1970",
+          "commons_file": null,
+          "role": "main",
+          "subject": "Black Sabbath"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "emotion",
+      "heading_cuts": [
+        "NATA COME",
+        "RIPENSAMENTO"
+      ],
+      "body": "Geezer Butler dice che Paranoid fu scritta come un ripensamento. Alla band serviva un riempitivo di tre minuti per l'album.",
+      "marker": "nata come ripensamento.",
+      "photos": [
+        {
+          "query": "Geezer Butler 1970",
+          "commons_file": "Geezer Butler, 1970.jpg",
+          "role": "side",
+          "subject": "Geezer Butler"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "result",
+      "heading_cuts": [
+        "N°4",
+        "singolo",
+        "N°1",
+        "album"
+      ],
+      "body": "Il singolo esce nell'agosto 1970 e arriva al numero 4 nella classifica britannica. L'album esce il 18 settembre 1970 e arriva al numero 1 nella classifica britannica.",
+      "marker": null,
+      "photos": [
+        {
+          "query": "Black Sabbath 1970",
+          "commons_file": null,
+          "role": "main",
+          "subject": "Black Sabbath"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "final",
+      "heading_cuts": [
+        "E TU?"
+      ],
+      "body": null,
+      "marker": "scrivila nei commenti ↓",
+      "photos": [
+        {
+          "query": "Black Sabbath live",
+          "commons_file": "Black Sabbath 1977.jpg",
+          "role": "side",
+          "subject": "Black Sabbath"
+        }
+      ],
+      "source_note": null
+    }
+  ],
+  "caption_body": "Il 16 giugno 1970 i Black Sabbath iniziano a registrare l'album Paranoid. Alla band serve un riempitivo di tre minuti: Tony Iommi inventa il riff mentre gli altri sono fuori a mangiare, Geezer Butler scrive in fretta il testo e Ozzy Osbourne lo legge mentre canta. Il singolo arriva al numero 4 nel Regno Unito, l'album al numero 1.",
+  "question": "Qual è il tuo riff dei Black Sabbath preferito?",
+  "listen_track": "Black Sabbath – Paranoid",
+  "lyric_quote": null,
+  "hashtags": [
+    "#blacksabbath",
+    "#paranoid",
+    "#musica70",
+    "#storiedellamusica",
+    "#50onrecord"
+  ]
+}

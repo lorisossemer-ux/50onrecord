@@ -1,0 +1,39 @@
+{
+  "id": "1988-guns-n-roses-paradise-city",
+  "artist": "Guns N' Roses",
+  "song": "Paradise City",
+  "decade": "80",
+  "strand": "studio",
+  "italian": false,
+  "key": "guns n roses|paradise city|studio",
+  "issue": 59,
+  "status": "ready",
+  "created_at": "2026-12-03T18:47:17.757210+00:00",
+  "photos": [
+    {
+      "author": "I Do Shows(Scott Penner)",
+      "license": "CC BY-SA 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Slash_in_2008.jpg"
+    },
+    {
+      "author": "Edvill",
+      "license": "CC BY 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Axl_Rose_2010.jpg"
+    },
+    {
+      "author": "Toglenn",
+      "license": "CC BY-SA 3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Duff_McKagan_2012.JPG"
+    },
+    {
+      "author": "Dineshraj Goomany from London, United Kingdom",
+      "license": "CC BY-SA 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Izzy_Stradlin_2012.jpg"
+    },
+    {
+      "author": "Kreepin Deth",
+      "license": "CC BY-SA 4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Slash_live_in_London_2022.jpg"
+    }
+  ]
+}

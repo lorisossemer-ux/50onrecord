@@ -1,0 +1,39 @@
+{
+  "id": "1970-black-sabbath-paranoid",
+  "artist": "Black Sabbath",
+  "song": "Paranoid",
+  "decade": "70",
+  "strand": "studio",
+  "italian": false,
+  "key": "black sabbath|paranoid|studio",
+  "issue": 58,
+  "status": "ready",
+  "created_at": "2026-12-03T18:47:09.691532+00:00",
+  "photos": [
+    {
+      "author": "Vertigo Records",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Black_Sabbath_(1970).jpg"
+    },
+    {
+      "author": "Warner Bros. Records",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Geezer_Butler,_1970.jpg"
+    },
+    {
+      "author": "Warner Bros. Records",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:SabsIommi.jpg"
+    },
+    {
+      "author": "Warner Bros. Records",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ozzy1970.jpg"
+    },
+    {
+      "author": "Anthony Catalano",
+      "license": "CC BY 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Black_Sabbath_1977.jpg"
+    }
+  ]
+}
