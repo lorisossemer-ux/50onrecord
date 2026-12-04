@@ -1,0 +1,34 @@
+{
+  "id": "1997-foo-fighters-everlong-emozione",
+  "artist": "Foo Fighters",
+  "song": "Everlong",
+  "decade": "90",
+  "strand": "emozione",
+  "italian": false,
+  "key": "foo fighters|everlong|emozione",
+  "issue": 60,
+  "status": "ready",
+  "created_at": "2026-12-04T09:55:56.847989+00:00",
+  "photos": [
+    {
+      "author": "Richard Riley from Nottingham, England",
+      "license": "CC BY 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Foo_Fighters_Stage_with_Dave_Grohl_(169898458).jpg"
+    },
+    {
+      "author": "Jo",
+      "license": "CC BY 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Foo_Fighters_Live_21.jpg"
+    },
+    {
+      "author": "Chairman of the Joint Chiefs of Staff from Washington D.C, United States\n\nDoD photo by Mass Communication Specialist 1st Class Chad J. McNeeley / Released",
+      "license": "CC BY 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:David_Letterman_2.jpg"
+    },
+    {
+      "author": "Raphael Pour-Hashemi",
+      "license": "CC BY 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:FoosDublin210819-2_(48620472807)_(cropped).jpg"
+    }
+  ]
+}
