@@ -1,0 +1,44 @@
+{
+  "id": "2005-coldplay-fix-you",
+  "artist": "Coldplay",
+  "song": "Fix You",
+  "decade": "00",
+  "strand": "privata",
+  "italian": false,
+  "key": "coldplay|fix you|privata",
+  "issue": 62,
+  "status": "ready",
+  "created_at": "2026-12-05T10:36:21.207274+00:00",
+  "photos": [
+    {
+      "author": "fibercool",
+      "license": "CC BY-SA 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chris_Martin_piano_Barcelona_2005.jpg"
+    },
+    {
+      "author": "Fibercool",
+      "license": "CC BY-SA 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Coldplay_in_Barcelona.jpg"
+    },
+    {
+      "author": "ilkerender at Flickr",
+      "license": "CC BY 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chris_Martin_2005.jpg"
+    },
+    {
+      "author": "Carlos Mario Ríos",
+      "license": "CC BY-SA 2.5",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chris_Martin_Concierto_de_Coldplay_en_Bogot%C3%A1_2010_-_(CROPPED).jpg"
+    },
+    {
+      "author": "Nathan Rüfli (http://www.nru.ch.vu)",
+      "license": "CC BY-SA 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Coldplay_concert_Zurich.jpg"
+    },
+    {
+      "author": "Netaholic13",
+      "license": "CC BY-SA 4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Coldplay_live_in_Kai_Tak_Stadium.jpg"
+    }
+  ]
+}

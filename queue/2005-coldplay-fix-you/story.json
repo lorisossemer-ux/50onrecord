@@ -1,0 +1,248 @@
+{
+  "id": "2005-coldplay-fix-you",
+  "artist": "Coldplay",
+  "song": "Fix You",
+  "year": 2005,
+  "decade": "00",
+  "strand": "privata",
+  "italian": false,
+  "facts": [
+    {
+      "claim": "Chris Martin conobbe Gwyneth Paltrow nel 2002, poco dopo la morte di suo padre, Bruce Paltrow.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fix_You",
+          "title": "Fix You",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://www.smoothradio.com/features/the-story-of/coldplay-fix-you-lyrics-meaning-video/",
+          "title": "The Story of... 'Fix You' by Coldplay",
+          "publisher": "Smooth Radio"
+        }
+      ]
+    },
+    {
+      "claim": "Chris Martin e Gwyneth Paltrow si sposarono nel 2003.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fix_You",
+          "title": "Fix You",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://americansongwriter.com/the-meaning-behind-fix-you-by-coldplay-and-who-it-helped-fix/",
+          "title": "The Meaning Behind \"Fix You\" by Coldplay and Who It Helped Fix",
+          "publisher": "American Songwriter"
+        }
+      ]
+    },
+    {
+      "claim": "Secondo Chris Martin, il suocero Bruce Paltrow comprò una grande tastiera poco prima di morire.",
+      "sources": [
+        {
+          "url": "https://www.songfacts.com/facts/coldplay/fix-you",
+          "title": "Fix You by Coldplay",
+          "publisher": "Songfacts"
+        },
+        {
+          "url": "https://www.smoothradio.com/features/the-story-of/coldplay-fix-you-lyrics-meaning-video/",
+          "title": "The Story of... 'Fix You' by Coldplay",
+          "publisher": "Smooth Radio"
+        }
+      ]
+    },
+    {
+      "claim": "Chris Martin accese quella tastiera e scoprì che aveva suoni straordinari.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fix_You",
+          "title": "Fix You",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://www.songfacts.com/facts/coldplay/fix-you",
+          "title": "Fix You by Coldplay",
+          "publisher": "Songfacts"
+        }
+      ]
+    },
+    {
+      "claim": "Nel 2015 Gwyneth Paltrow disse al programma radiofonico di Howard Stern che Fix You parlava del tentativo di Chris Martin di rimetterla in sesto dopo la morte di suo padre.",
+      "sources": [
+        {
+          "url": "https://www.songfacts.com/facts/coldplay/fix-you",
+          "title": "Fix You by Coldplay",
+          "publisher": "Songfacts"
+        },
+        {
+          "url": "https://www.smoothradio.com/features/the-story-of/coldplay-fix-you-lyrics-meaning-video/",
+          "title": "The Story of... 'Fix You' by Coldplay",
+          "publisher": "Smooth Radio"
+        },
+        {
+          "url": "https://americansongwriter.com/the-meaning-behind-fix-you-by-coldplay-and-who-it-helped-fix/",
+          "title": "The Meaning Behind \"Fix You\" by Coldplay and Who It Helped Fix",
+          "publisher": "American Songwriter"
+        }
+      ]
+    },
+    {
+      "claim": "Fix You è nell'album X&Y dei Coldplay, del 2005.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fix_You",
+          "title": "Fix You",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://www.smoothradio.com/features/the-story-of/coldplay-fix-you-lyrics-meaning-video/",
+          "title": "The Story of... 'Fix You' by Coldplay",
+          "publisher": "Smooth Radio"
+        }
+      ]
+    },
+    {
+      "claim": "Fix You raggiunse il numero 4 della classifica dei singoli britannica, con ingresso il 17 settembre 2005.",
+      "sources": [
+        {
+          "url": "https://www.officialcharts.com/songs/coldplay-fix-you/",
+          "title": "Fix You",
+          "publisher": "Official Charts Company"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Fix_You",
+          "title": "Fix You",
+          "publisher": "Wikipedia"
+        }
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "kind": "cover",
+      "heading_cuts": [
+        "UNA TASTIERA",
+        "mai accesa",
+        "FIX YOU"
+      ],
+      "body": null,
+      "marker": "una canzone nata da un lutto ↓",
+      "photos": [
+        {
+          "query": "Chris Martin Coldplay concert 2005",
+          "commons_file": null,
+          "role": "main",
+          "subject": "Chris Martin"
+        },
+        {
+          "query": "Coldplay live 2005",
+          "commons_file": null,
+          "role": "side",
+          "subject": "Coldplay"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "note",
+      "heading_cuts": [
+        "2002",
+        "IL LUTTO"
+      ],
+      "body": "Nel 2002 Chris Martin conosce Gwyneth Paltrow, poco dopo la morte di suo padre, Bruce Paltrow. Nel 2003 si sposano.",
+      "marker": "dopo la perdita →",
+      "photos": [
+        {
+          "query": "Chris Martin 2005",
+          "commons_file": null,
+          "role": "main",
+          "subject": "Chris Martin"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "note",
+      "heading_cuts": [
+        "LA TASTIERA"
+      ],
+      "body": "Secondo Chris Martin, il suocero Bruce Paltrow comprò una grande tastiera poco prima di morire. Martin la accende e scopre che ha suoni straordinari.",
+      "marker": "un regalo che diventa musica",
+      "photos": [
+        {
+          "query": "Chris Martin piano Coldplay",
+          "commons_file": null,
+          "role": "main",
+          "subject": "Chris Martin"
+        }
+      ],
+      "source_note": "fonte: Chris Martin, intervista a USA Today"
+    },
+    {
+      "kind": "emotion",
+      "heading_cuts": [
+        "RIMETTERLA",
+        "in sesto"
+      ],
+      "body": "Nel 2015 Gwyneth Paltrow dice al programma di Howard Stern che Fix You parlava del tentativo di Chris Martin di rimetterla in sesto dopo la morte di suo padre.",
+      "marker": "mandala a chi ha perso qualcuno.",
+      "photos": [
+        {
+          "query": "Coldplay Chris Martin live",
+          "commons_file": null,
+          "role": "side",
+          "subject": "Chris Martin"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "result",
+      "heading_cuts": [
+        "N°4",
+        "in Inghilterra",
+        "2005"
+      ],
+      "body": "Fix You è nell'album X&Y, del 2005. Raggiunge il numero 4 della classifica britannica dei singoli, con ingresso il 17 settembre 2005.",
+      "marker": null,
+      "photos": [
+        {
+          "query": "Coldplay 2005 concert",
+          "commons_file": null,
+          "role": "main",
+          "subject": "Coldplay"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "final",
+      "heading_cuts": [
+        "E TU?"
+      ],
+      "body": null,
+      "marker": "scrivila nei commenti ↓",
+      "photos": [
+        {
+          "query": "Coldplay live",
+          "commons_file": null,
+          "role": "side",
+          "subject": "Coldplay"
+        }
+      ],
+      "source_note": null
+    }
+  ],
+  "caption_body": "Nel 2002 Chris Martin conosce Gwyneth Paltrow, poco dopo la morte di suo padre. Secondo Martin, il suocero aveva comprato una grande tastiera poco prima di morire: lui la accende e scopre suoni straordinari. Nel 2015 Paltrow ha detto che Fix You parlava del tentativo di Martin di rimetterla in sesto dopo quella perdita. Il brano, nell'album X&Y, ha raggiunto il numero 4 in classifica nel Regno Unito.",
+  "question": "Qual è la canzone che ti ha aiutato in un momento difficile?",
+  "listen_track": "Coldplay – Fix You",
+  "lyric_quote": null,
+  "hashtags": [
+    "#coldplay",
+    "#fixyou",
+    "#musica2000",
+    "#storiedellamusica",
+    "#50onrecord"
+  ]
+}

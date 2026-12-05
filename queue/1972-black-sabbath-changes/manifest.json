@@ -1,0 +1,39 @@
+{
+  "id": "1972-black-sabbath-changes",
+  "artist": "Black Sabbath",
+  "song": "Changes",
+  "decade": "70",
+  "strand": "privata",
+  "italian": false,
+  "key": "black sabbath|changes|privata",
+  "issue": 61,
+  "status": "ready",
+  "created_at": "2026-12-05T10:36:07.201454+00:00",
+  "photos": [
+    {
+      "author": "Majalah Varianada",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Black_Sabbath_Majalah_Varianada_Edisi_74_Tahun_1972.jpg"
+    },
+    {
+      "author": "Photograph by Mike Peel (www.mikepeel.net).",
+      "license": "CC BY-SA 4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:At_Tenerife_2023_049.jpg"
+    },
+    {
+      "author": "Stefan Brending (2eight)",
+      "license": "CC BY-SA 4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2019_RiP_Deadland_Ritual_-_Geezer_Butler_-_by_2eight_-_8SC9916.jpg"
+    },
+    {
+      "author": "Vertigo Records",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Black_Sabbath_(1970).jpg"
+    },
+    {
+      "author": "Elliott Brown from Birmingham, United Kingdom",
+      "license": "CC BY-SA 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Black_Sabbath_Bench_on_the_Black_Sabbath_Bench,_Broad_Street,_Birmingham_(48158919587).jpg"
+    }
+  ]
+}
