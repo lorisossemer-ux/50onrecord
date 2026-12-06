@@ -1,0 +1,39 @@
+{
+  "id": "1975-queen-bohemian-rhapsody",
+  "artist": "Queen",
+  "song": "Bohemian Rhapsody",
+  "decade": "70",
+  "strand": "studio",
+  "italian": false,
+  "key": "queen|bohemian rhapsody|studio",
+  "issue": 63,
+  "status": "ready",
+  "created_at": "2026-12-06T08:48:29.286050+00:00",
+  "photos": [
+    {
+      "author": "Koh Hasebe; Distributed by Elektra Records",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Freddie_Mercury_2_(1975_Elektra_publicity_photo).png"
+    },
+    {
+      "author": "Koh Hasebe; Distributed by Elektra Records",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Brian_May_A_Night_At_The_Opera_(1975_Elektra_publicity_photo_02).jpg"
+    },
+    {
+      "author": "Postal administration of Canada (= \"British Dominion of Canada\"). From photograph bу Dorothy Wilding.",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Canada_1962_Mi_293yI_stamp_with_centre_phosphor_band_(Queen_Elizabeth_II_from_photograph_b%D1%83_Dorothy_Wilding).jpg"
+    },
+    {
+      "author": "Koh Hasebe; Distributed by Elektra Records",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Roger_Taylor_A_Night_At_The_Opera_(1975_Elektra_publicity_photo_02).jpg"
+    },
+    {
+      "author": "Thomas Steffan by using Olympus Camedia C700",
+      "license": "CC BY-SA 3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Queen_2005_1010016.JPG"
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "id": "1975-queen-bohemian-rhapsody",
+  "artist": "Queen",
+  "song": "Bohemian Rhapsody",
+  "year": 1975,
+  "decade": "70",
+  "strand": "studio",
+  "italian": false,
+  "facts": [
+    {
+      "claim": "Queen iniziarono a registrare Bohemian Rhapsody il 24 agosto 1975 allo Rockfield Studio, a Monmouth, in Galles. La registrazione durò circa tre settimane.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bohemian_Rhapsody",
+          "title": "Bohemian Rhapsody",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://www.thisdayinmusic.com/liner-notes/bohemian-rhapsody/",
+          "title": "Bohemian Rhapsody - Queen",
+          "publisher": "This Day in Music"
+        },
+        {
+          "url": "https://robertgreenbergmusic.com/music-history-monday-bohemian-rhapsody/",
+          "title": "Music History Monday: Bohemian Rhapsody",
+          "publisher": "Robert Greenberg Music"
+        }
+      ]
+    },
+    {
+      "claim": "Mercury, May e Taylor cantarono le parti vocali per dieci-dodici ore al giorno, fino a 180 sovraincisioni.",
+      "sources": [
+        {
+          "url": "https://www.thisdayinmusic.com/liner-notes/bohemian-rhapsody/",
+          "title": "Bohemian Rhapsody - Queen",
+          "publisher": "This Day in Music"
+        },
+        {
+          "url": "https://robertgreenbergmusic.com/music-history-monday-bohemian-rhapsody/",
+          "title": "Music History Monday: Bohemian Rhapsody",
+          "publisher": "Robert Greenberg Music"
+        }
+      ]
+    },
+    {
+      "claim": "Mercury disse che Bohemian Rhapsody era sostanzialmente tre canzoni che voleva pubblicare e che le mise insieme.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bohemian_Rhapsody",
+          "title": "Bohemian Rhapsody",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://robertgreenbergmusic.com/music-history-monday-bohemian-rhapsody/",
+          "title": "Music History Monday: Bohemian Rhapsody",
+          "publisher": "Robert Greenberg Music"
+        }
+      ]
+    },
+    {
+      "claim": "Il produttore Roy Thomas Baker raccontò che Mercury suonò al piano la parte iniziale, poi si fermò e disse che lì entrava la parte d'opera.",
+      "sources": [
+        {
+          "url": "https://ultimateclassicrock.com/queen-bohemian-rhapsody/",
+          "title": "The Day Queen Began Recording Their Masterpiece, 'Bohemian Rhapsody'",
+          "publisher": "Ultimate Classic Rock"
+        },
+        {
+          "url": "https://www.thisdayinmusic.com/liner-notes/bohemian-rhapsody/",
+          "title": "Bohemian Rhapsody - Queen",
+          "publisher": "This Day in Music"
+        }
+      ]
+    },
+    {
+      "claim": "La EMI non era convinta: la canzone, lunga quasi sei minuti (5:55), era troppo lunga per la radio.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bohemian_Rhapsody",
+          "title": "Bohemian Rhapsody",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://ultimateclassicrock.com/queen-bohemian-rhapsody/",
+          "title": "The Day Queen Began Recording Their Masterpiece, 'Bohemian Rhapsody'",
+          "publisher": "Ultimate Classic Rock"
+        }
+      ]
+    },
+    {
+      "claim": "Il dj Kenny Everett ricevette una copia dalla band e la trasmise 14 volte in due giorni.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bohemian_Rhapsody",
+          "title": "Bohemian Rhapsody",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://www.thisdayinmusic.com/liner-notes/bohemian-rhapsody/",
+          "title": "Bohemian Rhapsody - Queen",
+          "publisher": "This Day in Music"
+        }
+      ]
+    },
+    {
+      "claim": "Bohemian Rhapsody uscì il 31 ottobre 1975 e restò al numero 1 nel Regno Unito per nove settimane.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bohemian_Rhapsody",
+          "title": "Bohemian Rhapsody",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://ultimateclassicrock.com/queen-bohemian-rhapsody/",
+          "title": "The Day Queen Began Recording Their Masterpiece, 'Bohemian Rhapsody'",
+          "publisher": "Ultimate Classic Rock"
+        },
+        {
+          "url": "https://www.thisdayinmusic.com/liner-notes/bohemian-rhapsody/",
+          "title": "Bohemian Rhapsody - Queen",
+          "publisher": "This Day in Music"
+        }
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "kind": "cover",
+      "heading_cuts": [
+        "UNA CANZONE",
+        "di 5:55",
+        "la EMI",
+        "DISSE NO"
+      ],
+      "body": null,
+      "marker": "troppo lunga per la radio ↓",
+      "photos": [
+        {
+          "query": "Freddie Mercury Queen 1975",
+          "commons_file": null,
+          "role": "main",
+          "subject": "Freddie Mercury"
+        },
+        {
+          "query": "Brian May Queen 1975",
+          "commons_file": null,
+          "role": "side",
+          "subject": "Brian May"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "note",
+      "heading_cuts": [
+        "GALLES",
+        "24 AGOSTO 1975"
+      ],
+      "body": "Queen iniziano a registrare Bohemian Rhapsody allo Rockfield Studio, a Monmouth, in Galles. La registrazione dura circa tre settimane.",
+      "marker": "tre settimane → 5:55",
+      "photos": [
+        {
+          "query": "Queen 1975 band",
+          "commons_file": null,
+          "role": "main",
+          "subject": "Queen"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "note",
+      "heading_cuts": [
+        "TRE CANZONI",
+        "in una"
+      ],
+      "body": "Mercury la descrive così: sostanzialmente tre canzoni che voleva pubblicare. Le mette insieme.",
+      "marker": "un'idea semplice →",
+      "photos": [
+        {
+          "query": "Freddie Mercury 1975",
+          "commons_file": null,
+          "role": "main",
+          "subject": "Freddie Mercury"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "trio",
+      "heading_cuts": [
+        "TRE VOCI",
+        "180 VOLTE"
+      ],
+      "body": "Mercury, May e Taylor cantano le parti vocali per dieci-dodici ore al giorno, fino a 180 sovraincisioni.",
+      "marker": "Freddie: voce | Brian: voce | Roger: voce",
+      "photos": [
+        {
+          "query": "Freddie Mercury 1975",
+          "commons_file": null,
+          "role": "trio",
+          "subject": "Freddie Mercury"
+        },
+        {
+          "query": "Brian May 1975",
+          "commons_file": null,
+          "role": "trio",
+          "subject": "Brian May"
+        },
+        {
+          "query": "Roger Taylor Queen 1975",
+          "commons_file": null,
+          "role": "trio",
+          "subject": "Roger Taylor"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "emotion",
+      "heading_cuts": [
+        "IL PIANO",
+        "e la sua pausa"
+      ],
+      "body": "Il produttore Roy Thomas Baker racconta che Mercury suonò al piano la parte iniziale, poi si fermò e disse che lì entrava la parte d'opera.",
+      "marker": "mandalo a chi ama l'opera nel rock.",
+      "photos": [
+        {
+          "query": "Freddie Mercury piano",
+          "commons_file": null,
+          "role": "side",
+          "subject": "Freddie Mercury"
+        }
+      ],
+      "source_note": "fonte: Roy Thomas Baker, produttore"
+    },
+    {
+      "kind": "note",
+      "heading_cuts": [
+        "LA EMI",
+        "NON CI CREDE"
+      ],
+      "body": "La EMI non è convinta: la canzone, lunga quasi sei minuti (5:55), è troppo lunga per la radio. Il dj Kenny Everett riceve una copia dalla band e la trasmette 14 volte in due giorni.",
+      "marker": "14 volte in due giorni",
+      "photos": [
+        {
+          "query": "Freddie Mercury Queen 1975",
+          "commons_file": null,
+          "role": "main",
+          "subject": "Freddie Mercury"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "result",
+      "heading_cuts": [
+        "N°1",
+        "NOVE SETTIMANE"
+      ],
+      "body": "Esce il 31 ottobre 1975 e resta al numero 1 nel Regno Unito per nove settimane.",
+      "marker": null,
+      "photos": [
+        {
+          "query": "Queen 1975 band",
+          "commons_file": null,
+          "role": "main",
+          "subject": "Queen"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "final",
+      "heading_cuts": [
+        "E TU?"
+      ],
+      "body": null,
+      "marker": "scrivila nei commenti ↓",
+      "photos": [
+        {
+          "query": "Brian May Queen",
+          "commons_file": null,
+          "role": "side",
+          "subject": "Brian May"
+        }
+      ],
+      "source_note": null
+    }
+  ],
+  "caption_body": "Quasi sei minuti, troppo lunghi per la radio secondo la EMI. Ma Queen la registrano lo stesso: tre settimane a Rockfield, 180 sovraincisioni di voci, tre canzoni messe insieme da Freddie Mercury. Esce il 31 ottobre 1975 e resta al numero 1 per nove settimane.",
+  "question": "Quale parte di Bohemian Rhapsody canti sempre a squarciagola?",
+  "listen_track": "Queen – Bohemian Rhapsody",
+  "lyric_quote": null,
+  "hashtags": [
+    "#queen",
+    "#freddiemercury",
+    "#musica70",
+    "#storiedellamusica",
+    "#50onrecord"
+  ]
+}
