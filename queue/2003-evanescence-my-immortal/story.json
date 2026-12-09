@@ -1,0 +1,247 @@
+{
+  "id": "2003-evanescence-my-immortal",
+  "artist": "Evanescence",
+  "song": "My Immortal",
+  "year": 2003,
+  "decade": "00",
+  "strand": "emozione",
+  "italian": false,
+  "facts": [
+    {
+      "claim": "Il testo di My Immortal fu scritto da Ben Moody su un tema di fantasia; Amy Lee scrisse la parte di pianoforte e aggiunse il ponte.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/My_Immortal_(song)",
+          "title": "My Immortal (song)",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://www.songfacts.com/facts/evanescence/my-immortal",
+          "title": "My Immortal",
+          "publisher": "Songfacts"
+        }
+      ]
+    },
+    {
+      "claim": "Nel 2000 My Immortal fu inclusa su Origin, una raccolta di brani usata come demo.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/My_Immortal_(song)",
+          "title": "My Immortal (song)",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://www.songfacts.com/facts/evanescence/my-immortal",
+          "title": "My Immortal",
+          "publisher": "Songfacts"
+        }
+      ]
+    },
+    {
+      "claim": "Nelle versioni successive furono aggiunti gli archi.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/My_Immortal_(song)",
+          "title": "My Immortal (song)",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://www.songfacts.com/facts/evanescence/my-immortal",
+          "title": "My Immortal",
+          "publisher": "Songfacts"
+        }
+      ]
+    },
+    {
+      "claim": "Ben Moody lasciò gli Evanescence nell'ottobre 2003, durante il tour.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ben_Moody",
+          "title": "Ben Moody",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://www.songfacts.com/facts/evanescence/my-immortal",
+          "title": "My Immortal",
+          "publisher": "Songfacts"
+        }
+      ]
+    },
+    {
+      "claim": "Il video di My Immortal fu girato a Barcellona.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/My_Immortal_(song)",
+          "title": "My Immortal (song)",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://www.songfacts.com/facts/evanescence/my-immortal",
+          "title": "My Immortal",
+          "publisher": "Songfacts"
+        }
+      ]
+    },
+    {
+      "claim": "Ad aprile 2004 My Immortal arrivò al numero 7 della classifica Billboard Hot 100.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/My_Immortal_(song)",
+          "title": "My Immortal (song)",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://www.songfacts.com/facts/evanescence/my-immortal",
+          "title": "My Immortal",
+          "publisher": "Songfacts"
+        }
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "kind": "cover",
+      "heading_cuts": [
+        "MY IMMORTAL",
+        "un testo",
+        "INVENTATO"
+      ],
+      "body": null,
+      "marker": "la storia di un brano nato demo ↓",
+      "photos": [
+        {
+          "query": "Amy Lee Evanescence",
+          "commons_file": null,
+          "role": "main",
+          "subject": "Amy Lee"
+        },
+        {
+          "query": "Ben Moody Evanescence",
+          "commons_file": null,
+          "role": "side",
+          "subject": "Ben Moody"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "note",
+      "heading_cuts": [
+        "IL TESTO",
+        "DI MOODY"
+      ],
+      "body": "Il testo di My Immortal fu scritto da Ben Moody su un tema di fantasia. Amy Lee scrisse la parte di pianoforte e aggiunse il ponte.",
+      "marker": "parole e piano, due mani",
+      "photos": [
+        {
+          "query": "Evanescence Amy Lee piano",
+          "commons_file": null,
+          "role": "main",
+          "subject": "Amy Lee"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "note",
+      "heading_cuts": [
+        "ORIGIN",
+        "2000"
+      ],
+      "body": "Nel 2000 My Immortal fu inclusa su Origin, una raccolta di brani usata come demo.",
+      "marker": "nata come demo",
+      "photos": [
+        {
+          "query": "Evanescence 2000",
+          "commons_file": null,
+          "role": "main",
+          "subject": "Evanescence"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "note",
+      "heading_cuts": [
+        "POI ARRIVANO",
+        "GLI ARCHI"
+      ],
+      "body": "Nelle versioni successive furono aggiunti gli archi.",
+      "marker": "stessa canzone, vestito nuovo",
+      "photos": [
+        {
+          "query": "Evanescence live",
+          "commons_file": null,
+          "role": "main",
+          "subject": "Evanescence"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "emotion",
+      "heading_cuts": [
+        "BEN MOODY",
+        "SE NE VA",
+        "OTTOBRE 2003"
+      ],
+      "body": "Ben Moody lasciò gli Evanescence nell'ottobre 2003, durante il tour.",
+      "marker": "mandala a chi ti ha lasciato una canzone",
+      "photos": [
+        {
+          "query": "Ben Moody",
+          "commons_file": null,
+          "role": "side",
+          "subject": "Ben Moody"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "result",
+      "heading_cuts": [
+        "NUMERO 7",
+        "APRILE 2004"
+      ],
+      "body": "Ad aprile 2004 My Immortal arrivò al numero 7 della classifica Billboard Hot 100. Il video fu girato a Barcellona.",
+      "marker": null,
+      "photos": [
+        {
+          "query": "Amy Lee 2004",
+          "commons_file": null,
+          "role": "main",
+          "subject": "Amy Lee"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "final",
+      "heading_cuts": [
+        "E TU?"
+      ],
+      "body": null,
+      "marker": "scrivilo nei commenti ↓",
+      "photos": [
+        {
+          "query": "Amy Lee Evanescence",
+          "commons_file": null,
+          "role": "side",
+          "subject": "Amy Lee"
+        }
+      ],
+      "source_note": null
+    }
+  ],
+  "caption_body": "Il testo di My Immortal fu scritto da Ben Moody su un tema di fantasia, mentre Amy Lee scrisse il pianoforte e aggiunse il ponte. Nel 2000 la canzone fu inclusa su Origin, usata come demo. Ad aprile 2004 arrivò al numero 7 della Billboard Hot 100.",
+  "question": "Quale canzone ti fa pensare a qualcuno che se n'è andato?",
+  "listen_track": "Evanescence – My Immortal",
+  "lyric_quote": null,
+  "hashtags": [
+    "#evanescence",
+    "#amylee",
+    "#musica2000",
+    "#storiedellamusica",
+    "#50onrecord"
+  ]
+}

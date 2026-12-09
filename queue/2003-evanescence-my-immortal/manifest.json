@@ -1,0 +1,39 @@
+{
+  "id": "2003-evanescence-my-immortal",
+  "artist": "Evanescence",
+  "song": "My Immortal",
+  "decade": "00",
+  "strand": "emozione",
+  "italian": false,
+  "key": "evanescence|my immortal|emozione",
+  "issue": 64,
+  "status": "ready",
+  "created_at": "2026-12-09T04:44:29.173633+00:00",
+  "photos": [
+    {
+      "author": "pinguino k from North Hollywood, USA",
+      "license": "CC BY 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lee,_Amy_(2007).jpg"
+    },
+    {
+      "author": "Kyle DZ",
+      "license": "CC BY 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Evanescence_2003_barcelona_ben_moody.jpg"
+    },
+    {
+      "author": "Naomi Lir",
+      "license": "CC BY-SA 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Evanescence_Amy_Lee_2011_concert_tour.jpg"
+    },
+    {
+      "author": "kitmasterbloke",
+      "license": "CC BY 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Evanescence_live_at_the_O2_Dome_London_141122_-_52507689546.jpg"
+    },
+    {
+      "author": "Jim Trottier",
+      "license": "CC BY-SA 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Evanescence_2003-2004_concert_picture.jpg"
+    }
+  ]
+}
