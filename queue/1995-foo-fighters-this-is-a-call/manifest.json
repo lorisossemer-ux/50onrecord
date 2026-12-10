@@ -1,0 +1,39 @@
+{
+  "id": "1995-foo-fighters-this-is-a-call",
+  "artist": "Foo Fighters",
+  "song": "This Is a Call",
+  "decade": "90",
+  "strand": "studio",
+  "italian": false,
+  "key": "foo fighters|this is a call|studio",
+  "issue": 66,
+  "status": "ready",
+  "created_at": "2026-12-10T08:15:16.377324+00:00",
+  "photos": [
+    {
+      "author": "Thomson200",
+      "license": "CC0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2021_Shaky_Knees_-_Foo_Fighters_(23).jpg"
+    },
+    {
+      "author": "Craig Carper",
+      "license": "CC BY 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dave-Grohl_drums.jpg"
+    },
+    {
+      "author": "Roger Woolman",
+      "license": "CC BY 3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dave_Grohl_(55208416).jpeg"
+    },
+    {
+      "author": "Ryanw2313",
+      "license": "CC BY-SA 3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dave_Grohl.jpg"
+    },
+    {
+      "author": "Richard Riley from Nottingham, England",
+      "license": "CC BY 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Foo_Fighters_Stage_with_Dave_Grohl_(169898458).jpg"
+    }
+  ]
+}
