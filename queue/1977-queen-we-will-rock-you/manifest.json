@@ -1,0 +1,49 @@
+{
+  "id": "1977-queen-we-will-rock-you",
+  "artist": "Queen",
+  "song": "We Will Rock You",
+  "decade": "70",
+  "strand": "studio",
+  "italian": false,
+  "key": "queen|we will rock you|studio",
+  "issue": 67,
+  "status": "ready",
+  "created_at": "2026-12-11T18:02:55.075368+00:00",
+  "photos": [
+    {
+      "author": "Christopher Hopper; Distributed by Elektra Records",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Queen_News_Of_The_World_(1977_Press_Kit_Photo_05)_Brian_May_(cropped).jpg"
+    },
+    {
+      "author": "Carl Lender",
+      "license": "CC BY-SA 3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Freddie_Mercury_performing_in_New_Haven,_CT,_November_1977.jpg"
+    },
+    {
+      "author": "Compadre Edua'h",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Brian_May.JPG"
+    },
+    {
+      "author": "QueenPerforming1978.jpg: Carl Lender at https://www.flickr.com/photos/clender/\nderivative work: мιѕѕ мαηzαηα (talk)",
+      "license": "CC BY-SA 3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:QueenPerforming1977-Brighter.jpg"
+    },
+    {
+      "author": "Raph_PH",
+      "license": "CC BY 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Queen_And_Adam_Lambert_-_The_O2_-_Tuesday_12th_December_2017_QueenO2121217-47_(39066610085)_Cropped.jpg"
+    },
+    {
+      "author": "Christopher Hopper; distributed by Elektra Records",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Brian_May_(1977_Press_Kit_Photo).jpg"
+    },
+    {
+      "author": "Thomas Steffan by using Olympus Camedia C700",
+      "license": "CC BY-SA 3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Queen_2005_1010016.JPG"
+    }
+  ]
+}
