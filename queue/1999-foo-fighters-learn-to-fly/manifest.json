@@ -1,0 +1,44 @@
+{
+  "id": "1999-foo-fighters-learn-to-fly",
+  "artist": "Foo Fighters",
+  "song": "Learn to Fly",
+  "decade": "90",
+  "strand": "emozione",
+  "italian": false,
+  "key": "foo fighters|learn to fly|emozione",
+  "issue": 68,
+  "status": "ready",
+  "created_at": "2026-12-12T09:27:55.321573+00:00",
+  "photos": [
+    {
+      "author": "Thomson200",
+      "license": "CC0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2021_Shaky_Knees_-_Foo_Fighters_(23).jpg"
+    },
+    {
+      "author": "Thomson200",
+      "license": "CC0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2021_Shaky_Knees_-_Foo_Fighters_(21).jpg"
+    },
+    {
+      "author": "Jo",
+      "license": "CC BY 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Foo_Fighters_Live_21.jpg"
+    },
+    {
+      "author": "Raphael Pour-Hashemi",
+      "license": "CC BY 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:FoosDublin210819-2_(48620472807)_(cropped).jpg"
+    },
+    {
+      "author": "Modtang at en.wikipedia",
+      "license": "CC BY-SA 3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nate_Mendel_2011-12-05_Adelaide_Oval_Australia.jpg"
+    },
+    {
+      "author": "Raphael Pour-Hashemi",
+      "license": "CC BY 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:FoosLollBerlin190917-21_(cropped).jpg"
+    }
+  ]
+}
