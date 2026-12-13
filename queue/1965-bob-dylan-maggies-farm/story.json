@@ -1,0 +1,271 @@
+{
+  "id": "1965-bob-dylan-maggies-farm",
+  "artist": "Bob Dylan",
+  "song": "Maggie's Farm",
+  "year": 1965,
+  "decade": "60",
+  "strand": "palco",
+  "italian": false,
+  "facts": [
+    {
+      "claim": "Nel luglio 1965, al Newport Folk Festival, Bob Dylan suonò con una band elettrica.",
+      "sources": [
+        {
+          "url": "https://glidemagazine.com/video/60-years-ago-today-bob-dylan-goes-electric-at-newport-folk-watch-like-a-rolling-stone-live-7-25-65/",
+          "title": "60 Years Ago Today: Bob Dylan Goes Electric At Newport Folk",
+          "publisher": "Glide Magazine"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Mike_Bloomfield",
+          "title": "Mike Bloomfield",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://collider.com/bob-dylan-newport-folk-festival-electric-controversy/",
+          "title": "Bob Dylan Made a Lot of Fans Angry With This Controversial Performance",
+          "publisher": "Collider"
+        }
+      ]
+    },
+    {
+      "claim": "Il set elettrico di Dylan a Newport comprese solo tre canzoni.",
+      "sources": [
+        {
+          "url": "https://glidemagazine.com/video/60-years-ago-today-bob-dylan-goes-electric-at-newport-folk-watch-like-a-rolling-stone-live-7-25-65/",
+          "title": "60 Years Ago Today: Bob Dylan Goes Electric At Newport Folk",
+          "publisher": "Glide Magazine"
+        },
+        {
+          "url": "https://collider.com/bob-dylan-newport-folk-festival-electric-controversy/",
+          "title": "Bob Dylan Made a Lot of Fans Angry With This Controversial Performance",
+          "publisher": "Collider"
+        }
+      ]
+    },
+    {
+      "claim": "Tra le canzoni c'erano Maggie's Farm e Like a Rolling Stone.",
+      "sources": [
+        {
+          "url": "https://glidemagazine.com/video/60-years-ago-today-bob-dylan-goes-electric-at-newport-folk-watch-like-a-rolling-stone-live-7-25-65/",
+          "title": "60 Years Ago Today: Bob Dylan Goes Electric At Newport Folk",
+          "publisher": "Glide Magazine"
+        },
+        {
+          "url": "https://www.rollingstone.com/music/music-news/like-a-rolling-stone-newport-folk-festival-1965-guitar-michael-bloomfield-bob-dylan-1235239660/",
+          "title": "'Like A Rolling Stone,' Newport Folk Festival 1965 Guitar for Sale",
+          "publisher": "Rolling Stone"
+        }
+      ]
+    },
+    {
+      "claim": "Con Dylan suonò Mike Bloomfield, chitarrista della Paul Butterfield Blues Band.",
+      "sources": [
+        {
+          "url": "https://glidemagazine.com/video/60-years-ago-today-bob-dylan-goes-electric-at-newport-folk-watch-like-a-rolling-stone-live-7-25-65/",
+          "title": "60 Years Ago Today: Bob Dylan Goes Electric At Newport Folk",
+          "publisher": "Glide Magazine"
+        },
+        {
+          "url": "https://collider.com/bob-dylan-newport-folk-festival-electric-controversy/",
+          "title": "Bob Dylan Made a Lot of Fans Angry With This Controversial Performance",
+          "publisher": "Collider"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Mike_Bloomfield",
+          "title": "Mike Bloomfield",
+          "publisher": "Wikipedia"
+        }
+      ]
+    },
+    {
+      "claim": "Dietro Dylan c'erano anche i tastieristi Al Kooper e Barry Goldberg.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mike_Bloomfield",
+          "title": "Mike Bloomfield",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://collider.com/bob-dylan-newport-folk-festival-electric-controversy/",
+          "title": "Bob Dylan Made a Lot of Fans Angry With This Controversial Performance",
+          "publisher": "Collider"
+        }
+      ]
+    },
+    {
+      "claim": "Tra il pubblico di Newport si sentirono fischi.",
+      "sources": [
+        {
+          "url": "https://collider.com/bob-dylan-newport-folk-festival-electric-controversy/",
+          "title": "Bob Dylan Made a Lot of Fans Angry With This Controversial Performance",
+          "publisher": "Collider"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Maggie%27s_Farm",
+          "title": "Maggie's Farm",
+          "publisher": "Wikipedia"
+        }
+      ]
+    },
+    {
+      "claim": "Dopo il set elettrico Dylan tornò sul palco con una chitarra acustica e suonò It's All Over Now, Baby Blue.",
+      "sources": [
+        {
+          "url": "https://glidemagazine.com/video/60-years-ago-today-bob-dylan-goes-electric-at-newport-folk-watch-like-a-rolling-stone-live-7-25-65/",
+          "title": "60 Years Ago Today: Bob Dylan Goes Electric At Newport Folk",
+          "publisher": "Glide Magazine"
+        },
+        {
+          "url": "https://www.rollingstone.com/music/music-news/like-a-rolling-stone-newport-folk-festival-1965-guitar-michael-bloomfield-bob-dylan-1235239660/",
+          "title": "'Like A Rolling Stone,' Newport Folk Festival 1965 Guitar for Sale",
+          "publisher": "Rolling Stone"
+        }
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "kind": "cover",
+      "heading_cuts": [
+        "TRE CANZONI",
+        "ELETTRICHE",
+        "e i FISCHI"
+      ],
+      "body": null,
+      "marker": "Newport, luglio 1965 ↓",
+      "photos": [
+        {
+          "query": "Bob Dylan 1965",
+          "commons_file": null,
+          "role": "main",
+          "subject": "Bob Dylan"
+        },
+        {
+          "query": "Mike Bloomfield",
+          "commons_file": null,
+          "role": "side",
+          "subject": "Mike Bloomfield"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "note",
+      "heading_cuts": [
+        "NEWPORT",
+        "LUGLIO 1965"
+      ],
+      "body": "Nel luglio 1965, al Newport Folk Festival, Bob Dylan suonò con una band elettrica.",
+      "marker": "una band elettrica, a Newport.",
+      "photos": [
+        {
+          "query": "Bob Dylan Newport Folk Festival",
+          "commons_file": null,
+          "role": "main",
+          "subject": "Bob Dylan"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "note",
+      "heading_cuts": [
+        "CHI SUONA",
+        "con LUI"
+      ],
+      "body": "Con Dylan suonò Mike Bloomfield, chitarrista della Paul Butterfield Blues Band. Dietro Dylan c'erano anche i tastieristi Al Kooper e Barry Goldberg.",
+      "marker": "Mike Bloomfield alla chitarra.",
+      "photos": [
+        {
+          "query": "Mike Bloomfield guitar",
+          "commons_file": null,
+          "role": "main",
+          "subject": "Mike Bloomfield"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "note",
+      "heading_cuts": [
+        "SOLO",
+        "TRE CANZONI"
+      ],
+      "body": "Il set elettrico di Dylan a Newport comprese solo tre canzoni. Tra le canzoni c'erano Maggie's Farm e Like a Rolling Stone.",
+      "marker": "solo tre canzoni elettriche.",
+      "photos": [
+        {
+          "query": "Bob Dylan electric guitar 1965",
+          "commons_file": null,
+          "role": "main",
+          "subject": "Bob Dylan"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "emotion",
+      "heading_cuts": [
+        "I FISCHI",
+        "di NEWPORT"
+      ],
+      "body": "Tra il pubblico di Newport si sentirono fischi.",
+      "marker": "tra il pubblico, fischi.",
+      "photos": [
+        {
+          "query": "Bob Dylan 1966",
+          "commons_file": null,
+          "role": "side",
+          "subject": "Bob Dylan"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "result",
+      "heading_cuts": [
+        "POI",
+        "L'ACUSTICA"
+      ],
+      "body": "Dopo il set elettrico Dylan tornò sul palco con una chitarra acustica e suonò It's All Over Now, Baby Blue.",
+      "marker": null,
+      "photos": [
+        {
+          "query": "Bob Dylan acoustic guitar",
+          "commons_file": null,
+          "role": "main",
+          "subject": "Bob Dylan"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "final",
+      "heading_cuts": [
+        "E TU?"
+      ],
+      "body": null,
+      "marker": "scrivila nei commenti ↓",
+      "photos": [
+        {
+          "query": "Bob Dylan",
+          "commons_file": null,
+          "role": "side",
+          "subject": "Bob Dylan"
+        }
+      ],
+      "source_note": null
+    }
+  ],
+  "caption_body": "Nel luglio 1965, al Newport Folk Festival, Bob Dylan suonò con una band elettrica. Il set comprese solo tre canzoni, tra cui Maggie's Farm e Like a Rolling Stone, e tra il pubblico si sentirono fischi. Poi Dylan tornò con una chitarra acustica per It's All Over Now, Baby Blue.",
+  "question": "Tu avresti applaudito o fischiato, quella sera a Newport?",
+  "listen_track": "Bob Dylan – Maggie's Farm",
+  "lyric_quote": null,
+  "hashtags": [
+    "#bobdylan",
+    "#newport1965",
+    "#musica60",
+    "#storiedellamusica",
+    "#50onrecord"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "1985-u2-bad",
+  "artist": "U2",
+  "song": "Bad",
+  "decade": "80",
+  "strand": "palco",
+  "italian": false,
+  "key": "u2|bad|palco",
+  "issue": 70,
+  "status": "ready",
+  "created_at": "2026-12-13T15:01:01.483964+00:00",
+  "photos": [
+    {
+      "author": "3x0=3",
+      "license": "CC BY 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Edge.jpg"
+    },
+    {
+      "author": "MelicansMatkin (talk, contributions)",
+      "license": "CC BY-SA 3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:U2-The_Unforgettable_Fire-live.JPG"
+    },
+    {
+      "author": "Agence Rol. Agence photographique (commanditaire)",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Municipale_(piste_de_Vincennes,_Grand_Prix_cycliste_de_Paris),_3-7-32,_%C3%A9quipe_du_C.S.I._(de_g._%C3%A0_d.)_Noret,_Bono,_Mithouard,_Vey_-_btv1b532569392.jpg"
+    },
+    {
+      "author": "Vidar Ruud",
+      "license": "CC BY-SA 4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:U2_performing_on_Unforgettable_Fire_Tour_in_Drammen_on_Jan_23_1985.jpg"
+    },
+    {
+      "author": "Peter Neill",
+      "license": "CC BY 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bono_U2_360_Tour_2011.jpg"
+    }
+  ]
+}
