@@ -1,0 +1,230 @@
+{
+  "id": "1995-oasis-wonderwall",
+  "artist": "Oasis",
+  "song": "Wonderwall",
+  "year": 1995,
+  "decade": "90",
+  "strand": "privata",
+  "italian": false,
+  "facts": [
+    {
+      "claim": "Noel Gallagher disse a NME che Wonderwall parlava della sua fidanzata Meg Mathews, che sposò nel 1997.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wonderwall_(song)",
+          "title": "Wonderwall (song)",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "http://www.radiox.co.uk/artists/oasis/who-was-wonderwall-written-about/",
+          "title": "Who was Wonderwall written about?",
+          "publisher": "Radio X"
+        }
+      ]
+    },
+    {
+      "claim": "Dopo il divorzio, nel 2001, Noel Gallagher disse in un documentario della BBC nel 2002 che i media gli avevano tolto il significato della canzone.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wonderwall_(song)",
+          "title": "Wonderwall (song)",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "http://www.radiox.co.uk/artists/oasis/who-was-wonderwall-written-about/",
+          "title": "Who was Wonderwall written about?",
+          "publisher": "Radio X"
+        }
+      ]
+    },
+    {
+      "claim": "Nello stesso documentario Noel Gallagher spiegò che Wonderwall è una canzone su un amico immaginario che verrà a salvarti da te stesso.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wonderwall_(song)",
+          "title": "Wonderwall (song)",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "http://www.radiox.co.uk/artists/oasis/who-was-wonderwall-written-about/",
+          "title": "Who was Wonderwall written about?",
+          "publisher": "Radio X"
+        }
+      ]
+    },
+    {
+      "claim": "Il titolo Wonderwall si ispira a Wonderwall Music, l'album di George Harrison legato al film Wonderwall.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wonderwall_(song)",
+          "title": "Wonderwall (song)",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "http://www.radiox.co.uk/artists/oasis/who-was-wonderwall-written-about/",
+          "title": "Who was Wonderwall written about?",
+          "publisher": "Radio X"
+        }
+      ]
+    },
+    {
+      "claim": "Wonderwall uscì nell'ottobre 1995 come quarto singolo dell'album (What's the Story) Morning Glory? e non arrivò al primo posto nel Regno Unito: in vetta restò I Believe di Robson & Jerome.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wonderwall_(song)",
+          "title": "Wonderwall (song)",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "http://www.radiox.co.uk/artists/oasis/who-was-wonderwall-written-about/",
+          "title": "Who was Wonderwall written about?",
+          "publisher": "Radio X"
+        }
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "kind": "cover",
+      "heading_cuts": [
+        "UNA CANZONE",
+        "due",
+        "VERITÀ"
+      ],
+      "body": null,
+      "marker": "prima era lei, poi no ↓",
+      "photos": [
+        {
+          "query": "Noel Gallagher Oasis",
+          "commons_file": null,
+          "role": "main",
+          "subject": "Noel Gallagher"
+        },
+        {
+          "query": "Liam Gallagher Oasis",
+          "commons_file": null,
+          "role": "side",
+          "subject": "Liam Gallagher"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "note",
+      "heading_cuts": [
+        "INGHILTERRA",
+        "1995"
+      ],
+      "body": "Nell'ottobre 1995 esce Wonderwall, quarto singolo dell'album (What's the Story) Morning Glory? degli Oasis.",
+      "marker": "il singolo → la domanda",
+      "photos": [
+        {
+          "query": "Noel Gallagher 1995",
+          "commons_file": null,
+          "role": "main",
+          "subject": "Noel Gallagher"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "note",
+      "heading_cuts": [
+        "LA PRIMA",
+        "versione"
+      ],
+      "body": "Noel Gallagher disse a NME che la canzone parlava della sua fidanzata Meg Mathews. La sposò nel 1997.",
+      "marker": "la dedica",
+      "photos": [
+        {
+          "query": "Noel Gallagher live",
+          "commons_file": null,
+          "role": "main",
+          "subject": "Noel Gallagher"
+        }
+      ],
+      "source_note": "fonte: Noel Gallagher a NME"
+    },
+    {
+      "kind": "note",
+      "heading_cuts": [
+        "IL TITOLO"
+      ],
+      "body": "Il titolo si ispira a Wonderwall Music, l'album di George Harrison legato al film Wonderwall.",
+      "marker": "un titolo preso in prestito",
+      "photos": [
+        {
+          "query": "George Harrison",
+          "commons_file": null,
+          "role": "main",
+          "subject": "George Harrison"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "emotion",
+      "heading_cuts": [
+        "UN AMICO",
+        "immaginario"
+      ],
+      "body": "Dopo il divorzio, nel 2001, Noel disse in un documentario della BBC che i media gli avevano tolto il significato della canzone. Spiegò che parla di un amico immaginario che verrà a salvarti da te stesso.",
+      "marker": "mandala a chi ti salva.",
+      "photos": [
+        {
+          "query": "Oasis band",
+          "commons_file": null,
+          "role": "side",
+          "subject": "Noel Gallagher"
+        }
+      ],
+      "source_note": "fonte: Noel Gallagher, documentario BBC (2002)"
+    },
+    {
+      "kind": "result",
+      "heading_cuts": [
+        "NON",
+        "IN VETTA"
+      ],
+      "body": "Nel Regno Unito Wonderwall non arrivò in vetta: al primo posto restò I Believe di Robson & Jerome.",
+      "marker": null,
+      "photos": [
+        {
+          "query": "Oasis Liam Gallagher live",
+          "commons_file": null,
+          "role": "main",
+          "subject": "Liam Gallagher"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "final",
+      "heading_cuts": [
+        "E TU?"
+      ],
+      "body": null,
+      "marker": "scrivila nei commenti ↓",
+      "photos": [
+        {
+          "query": "Oasis Noel Gallagher",
+          "commons_file": null,
+          "role": "side",
+          "subject": "Noel Gallagher"
+        }
+      ],
+      "source_note": null
+    }
+  ],
+  "caption_body": "Noel Gallagher disse a NME che Wonderwall parlava della sua fidanzata Meg Mathews, che sposò nel 1997. Dopo il divorzio spiegò che parla di un amico immaginario che verrà a salvarti da te stesso. Nel Regno Unito il singolo non arrivò al primo posto.",
+  "question": "Per te di chi parla Wonderwall?",
+  "listen_track": "Oasis – Wonderwall",
+  "lyric_quote": null,
+  "hashtags": [
+    "#oasis",
+    "#wonderwall",
+    "#musica90",
+    "#storiedellamusica",
+    "#50onrecord"
+  ]
+}
