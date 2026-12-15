@@ -1,0 +1,248 @@
+{
+  "id": "2002-coldplay-clocks",
+  "artist": "Coldplay",
+  "song": "Clocks",
+  "year": 2002,
+  "decade": "00",
+  "strand": "studio",
+  "italian": false,
+  "facts": [
+    {
+      "claim": "Chris Martin scrisse il riff di piano di Clocks in uno studio di Liverpool.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Clocks_(song)",
+          "title": "Clocks (song)",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://www.songfacts.com/facts/coldplay/clocks",
+          "title": "Clocks by Coldplay",
+          "publisher": "Songfacts"
+        }
+      ]
+    },
+    {
+      "claim": "Secondo Chris Martin, Clocks fu ispirata dai Muse.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Clocks_(song)",
+          "title": "Clocks (song)",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://www.songfacts.com/facts/coldplay/clocks",
+          "title": "Clocks by Coldplay",
+          "publisher": "Songfacts"
+        }
+      ]
+    },
+    {
+      "claim": "Clocks nacque a ridosso dell'uscita dell'album A Rush of Blood to the Head: la band la mise da parte, pensando di lavorarci per il disco successivo.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Clocks_(song)",
+          "title": "Clocks (song)",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://www.songfacts.com/facts/coldplay/clocks",
+          "title": "Clocks by Coldplay",
+          "publisher": "Songfacts"
+        }
+      ]
+    },
+    {
+      "claim": "Il manager Phil Harvey convinse la band a registrare Clocks per l'album.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Clocks_(song)",
+          "title": "Clocks (song)",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://www.songfacts.com/facts/coldplay/clocks",
+          "title": "Clocks by Coldplay",
+          "publisher": "Songfacts"
+        }
+      ]
+    },
+    {
+      "claim": "Clocks vinse il Grammy come Record of the Year nel 2004.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Clocks_(song)",
+          "title": "Clocks (song)",
+          "publisher": "Wikipedia"
+        },
+        {
+          "url": "https://www.grammy.com/songs/clocks/",
+          "title": "Clocks (Song) by Coldplay: Grammy Wins and Nominations",
+          "publisher": "Grammy.com"
+        }
+      ]
+    },
+    {
+      "claim": "Ai Grammy del 2004 Clocks superò, tra gli altri, Beyoncé e OutKast.",
+      "sources": [
+        {
+          "url": "https://www.songfacts.com/facts/coldplay/clocks",
+          "title": "Clocks by Coldplay",
+          "publisher": "Songfacts"
+        },
+        {
+          "url": "https://news.yahoo.com/grammys-flashback-coldplay-beat-beyonce-180024515.html",
+          "title": "Grammys flashback: Coldplay beat Beyonce, OutKast and Eminem for Record of the Year back in 2004",
+          "publisher": "Yahoo"
+        }
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "kind": "cover",
+      "heading_cuts": [
+        "UN RIFF",
+        "arrivato",
+        "TROPPO",
+        "TARDI"
+      ],
+      "body": null,
+      "marker": "e poi vinse un Grammy ↓",
+      "photos": [
+        {
+          "query": "Chris Martin Coldplay concert",
+          "commons_file": null,
+          "role": "main",
+          "subject": "Chris Martin"
+        },
+        {
+          "query": "Coldplay live",
+          "commons_file": null,
+          "role": "side",
+          "subject": "Coldplay"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "note",
+      "heading_cuts": [
+        "LIVERPOOL",
+        "STUDIO"
+      ],
+      "body": "Chris Martin scrive il riff di piano di Clocks in uno studio di Liverpool. Il brano nasce a ridosso dell'uscita dell'album A Rush of Blood to the Head.",
+      "marker": "un riff al piano →",
+      "photos": [
+        {
+          "query": "Chris Martin piano",
+          "commons_file": null,
+          "role": "main",
+          "subject": "Chris Martin"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "note",
+      "heading_cuts": [
+        "IL MODELLO",
+        "MUSE"
+      ],
+      "body": "Secondo Chris Martin, Clocks è ispirata dai Muse.",
+      "marker": "l'idea veniva dai Muse",
+      "photos": [
+        {
+          "query": "Muse band live",
+          "commons_file": null,
+          "role": "main",
+          "subject": "Muse"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "note",
+      "heading_cuts": [
+        "MESSA",
+        "DA PARTE"
+      ],
+      "body": "La band mette il brano da parte, pensando di lavorarci per il disco successivo.",
+      "marker": "e invece →",
+      "photos": [
+        {
+          "query": "Coldplay band",
+          "commons_file": null,
+          "role": "main",
+          "subject": "Coldplay"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "emotion",
+      "heading_cuts": [
+        "IL MANAGER",
+        "insiste"
+      ],
+      "body": "Il manager Phil Harvey convince la band a registrare Clocks per l'album.",
+      "marker": "Phil Harvey: registratela!",
+      "photos": [
+        {
+          "query": "Chris Martin",
+          "commons_file": null,
+          "role": "side",
+          "subject": "Chris Martin"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "result",
+      "heading_cuts": [
+        "GRAMMY",
+        "RECORD OF",
+        "THE YEAR"
+      ],
+      "body": "Clocks vince il Grammy come Record of the Year nel 2004. Tra gli altri, supera Beyoncé e OutKast.",
+      "marker": null,
+      "photos": [
+        {
+          "query": "Coldplay Grammy",
+          "commons_file": null,
+          "role": "main",
+          "subject": "Coldplay"
+        }
+      ],
+      "source_note": null
+    },
+    {
+      "kind": "final",
+      "heading_cuts": [
+        "E TU?"
+      ],
+      "body": null,
+      "marker": "scrivila nei commenti ↓",
+      "photos": [
+        {
+          "query": "Jonny Buckland Coldplay",
+          "commons_file": null,
+          "role": "side",
+          "subject": "Jonny Buckland"
+        }
+      ],
+      "source_note": null
+    }
+  ],
+  "caption_body": "Chris Martin scrive il riff di piano di Clocks in uno studio di Liverpool, a ridosso dell'uscita dell'album. La band la mette da parte, ma il manager Phil Harvey la convince a registrarla. Nel 2004 vince il Grammy come Record of the Year, superando tra gli altri Beyoncé e OutKast.",
+  "question": "Quale canzone dei Coldplay ti ha accompagnato di più?",
+  "listen_track": "Coldplay – Clocks",
+  "lyric_quote": null,
+  "hashtags": [
+    "#coldplay",
+    "#clocks",
+    "#musica2000",
+    "#storiedellamusica",
+    "#50onrecord"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "2002-coldplay-clocks",
+  "artist": "Coldplay",
+  "song": "Clocks",
+  "decade": "00",
+  "strand": "studio",
+  "italian": false,
+  "key": "coldplay|clocks|studio",
+  "issue": 72,
+  "status": "ready",
+  "created_at": "2026-12-15T17:02:24.720232+00:00",
+  "photos": [
+    {
+      "author": "Roger Woolman",
+      "license": "CC BY 3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chris_Martin_(55208418).jpeg"
+    },
+    {
+      "author": "Netaholic13",
+      "license": "CC BY-SA 4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Coldplay_live_in_Kai_Tak_Stadium.jpg"
+    },
+    {
+      "author": "Wonker Wonker from London, United Kingdom",
+      "license": "CC BY 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chris-Martin-piano-BBC.jpg"
+    },
+    {
+      "author": "Raph_PH",
+      "license": "CC BY 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ColdplayBBC071221_(cropped).jpg"
+    }
+  ]
+}
